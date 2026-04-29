@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #01A89C; /* Teal */
+    --secondary: #AB8444; /* Gold */
+    --accent: #AB8444;
+    --background: #FFFFFF; /* White Background */
+    --surface: rgba(255, 255, 255, 0.85); /* Light glass surface */
+    --text: #1F2937; /* Dark Gray for text readability */
+  }
+
+  body {
+    @apply bg-[var(--background)] text-[var(--text)] antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-[var(--surface)] backdrop-blur-md border border-gray-200 shadow-sm;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

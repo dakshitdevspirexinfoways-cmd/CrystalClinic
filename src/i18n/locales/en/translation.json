@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Radiate Confidence with Flawless Skin & Hair",
+    "subtitle": "Experience premium dermatology and laser treatments tailored to your unique beauty at Rajkot's leading clinic.",
+    "cta_book": "Book Appointment",
+    "cta_services": "Our Services"
+  },
+  "about": {
+    "title": "About Crystal Clinic",
+    "description_1": "At Crystal Hair and Skin Laser Clinic, we believe in enhancing your natural beauty with state-of-the-art medical treatments.",
+    "description_2": "Located in the heart of Rajkot, Gujarat, our expert dermatologists use advanced technology to provide safe and effective solutions for all your skin and hair concerns.",
+    "stats_patients": "Happy Patients",
+    "stats_experience": "Years Experience",
+    "stats_treatments": "Treatments Available"
+  },
+  "services": {
+    "title": "Premium Services",
+    "subtitle": "Advanced treatments for your skin and hair",
+    "laser": "Laser Hair Removal",
+    "laser_desc": "Painless and permanent hair reduction using advanced diode laser technology.",
+    "skin": "Skin Rejuvenation",
+    "skin_desc": "Restore youthful glow with peeling, hydrafacial, and anti-aging treatments.",
+    "hair": "Hair Restoration",
+    "hair_desc": "Effective PRP and medical therapies to combat hair thinning and loss."
+  },
+  "gallery": {
+    "title": "Our Clinic & Results",
+    "subtitle": "A glimpse into our luxurious space and patient transformations"
+  },
+  "testimonials": {
+    "title": "Patient Stories",
+    "subtitle": "What our clients say about us"
+  },
+  "contact": {
+    "title": "Book Your Consultation",
+    "subtitle": "Ready to transform your skin and hair? Get in touch with us today.",
+    "form_name": "Full Name",
+    "form_phone": "Phone Number",
+    "form_service": "Select Service",
+    "form_message": "Message",
+    "form_submit": "Request Appointment",
+    "info_address": "Address",
+    "info_phone": "Phone",
+    "info_email": "Email"
+  },
+  "footer": {
+    "description": "Premium dermatology and laser clinic in Rajkot.",
+    "quick_links": "Quick Links",
+    "contact_info": "Contact Info",
+    "rights": "All rights reserved."
+  }
+}
